@@ -1,0 +1,4 @@
+/target
+
+# Don't publish puzzles, per AoC rules
+/puzzles/
